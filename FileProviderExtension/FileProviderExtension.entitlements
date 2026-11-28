@@ -3,14 +3,14 @@
 <plist version="1.0">
 <dict>
 	<key>com.apple.developer.default-data-protection</key>
-	<string>NSFileProtectionCompleteUntilFirstUserAuthentication</string>
+	<string>NSFileProtectionComplete</string>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.org.cryptomator.ios</string>
+		<string>group.org.cryptomator.ios.vasu</string>
 	</array>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)org.cryptomator.ios</string>
+		<string>$(AppIdentifierPrefix)org.cryptomator.ios.vasu</string>
 	</array>
 </dict>
 </plist>

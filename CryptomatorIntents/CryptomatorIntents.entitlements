@@ -4,7 +4,7 @@
 <dict>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.org.cryptomator.ios</string>
+		<string>group.org.cryptomator.ios.vasu</string>
 	</array>
 </dict>
 </plist>

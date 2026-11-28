@@ -40,7 +40,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>org.cryptomator.ios</string>
+			<string>org.cryptomator.ios.vasu</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>cryptomator</string>
